@@ -1,0 +1,19 @@
+# --- Project Specific Data ---
+# Ignore the SmartCart customer dataset
+smartcart_customers.csv
+
+# Recommended: Ignore all CSV files to prevent future data leaks
+*.csv
+
+# --- Jupyter Notebooks ---
+# Ignore the hidden autosave folders created by Jupyter
+.ipynb_checkpoints/
+
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+
+# --- Environments ---
+env/
+venv/
+.venv/
